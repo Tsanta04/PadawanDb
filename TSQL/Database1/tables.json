@@ -1,0 +1,41 @@
+[
+    {
+        "id": 1,
+        "name": "fesrers",
+        "attribut": [
+            {
+                "name": "kkkkk",
+                "type": "INT",
+                "contraint": "PK",
+                "default": "auto_increment"
+            },
+            {
+                "name": "ohatra",
+                "type": "VARCHAR",
+                "default": "NULL"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "toto",
+        "attribut": [
+            {
+                "name": "id",
+                "type": "INT",
+                "constraint": "PK",
+                "default": "AUTO_INCREMENT"
+            },
+            {
+                "name": "name",
+                "type": "VARCHAR",
+                "constraint": "NOT_NULL"
+            },
+            {
+                "name": "age",
+                "type": "INT",
+                "constraint": "NOT_NULL"
+            }
+        ]
+    }
+]
