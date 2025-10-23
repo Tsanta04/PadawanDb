@@ -1,0 +1,32 @@
+Redirige comme help de prompt: 
+
+ACCESS TO db
+
+SHOW USERS
+SHOW TABLES
+SHOW DB
+
+DESCRIBE TABLE tb
+
+CREATE DB nom
+CREATE USER nom PASSWORD pwd AS ADMIN/USER
+CREATE TABLE tb1 (id INT PK AUTO_INCREMENT, nom TEXT NOT_NULL, prenom TEXT, naiss DATE)
+
+GRANT PRIVILEGE AWR ON db(table)/db TO user
+REVOKE PRIVILEGE AWR ON db(table)/db TO user
+
+MODIFY USER AS ADMIN/USER PASSWORD pwd
+MODIFY DB nom RENAME TO new_nom
+MODIFY TABLE nom_table RENAME TO new_nom_table
+MODIFY TABLE table RENAME COLUMN name TO new_name
+
+MODIFY TABLE table DROP COLUMN nom_col
+MODIFY TABLE table MODIFY COLUMN (prenom TEXT NOT_NULL)
+MODIFY TABLE table ADD COLUMN (age TEXT DEFAULT:0)
+
+INSERT INTO TABLE table1 (name,prenom) VALUES ('Tsanta','Mirindra')
+INSERT INTO TABLE table1 (name,prenom,dateNaiss) VALUES ('Tsanta','Ran',2024-17-13)
+
+SELECT * FROM table
+SELECT name,firstname FROM table
+SELECT * FROM table1 WHERE name="Tsanta" AND dateNaiss=2024-11-13

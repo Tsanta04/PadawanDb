@@ -1,0 +1,10 @@
+{
+    "Admin": [
+        "READ",
+        "WRITE",
+        "ACCESS"
+    ],
+    "tsanta": [
+        "ACCESS"
+    ]
+}
